@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App container helpers */
+.container-narrow {
+  @apply mx-auto max-w-6xl px-6;
+}
+
+/* widen overall container by additional 2cm to grow right content width */
+.container-narrow {
+  max-width: calc(72rem + 2cm);
+}
+
+

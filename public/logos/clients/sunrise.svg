@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sunriseGradient" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFA500"/>
+      <stop offset="1" stop-color="#FF6B6B"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="10" fill="#FFF7ED"/>
+  <circle cx="32" cy="34" r="12" fill="url(#sunriseGradient)"/>
+  <path d="M8 44h48" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32 14v6M18 20l4 4M46 20l-4 4M12 32h6M52 32h-6" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+</svg>
+
+
